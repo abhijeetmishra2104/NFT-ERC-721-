@@ -34,13 +34,12 @@ contract MoodNft is ERC721 {
     }
 
     function flipMood(uint256 tokenId) public {
-        if(getApproved(tokenId) != msg.sender && ownerOf(tokenId) != msg.sender){
+        if (ownerOf(tokenId) != msg.sender && getApproved(tokenId) != msg.sender) {
             revert MoodNft__CannotFlipMoodIfNotOwner();
         }
-        if(s_tokenIdToMood[tokenId] == Mood.HAPPY){
+        if (s_tokenIdToMood[tokenId] == Mood.HAPPY) {
             s_tokenIdToMood[tokenId] = Mood.SAD;
-        }
-        else{
+        } else {
             s_tokenIdToMood[tokenId] = Mood.HAPPY;
         }
     }
@@ -51,7 +50,7 @@ contract MoodNft is ERC721 {
 
     function tokenURI(uint256 tokenId) public view override returns(string memory){
         string memory imageURI;
-        if(s_tokenIdToMood[s_tokenCounter] == Mood.HAPPY){
+        if(s_tokenIdToMood[tokenId] == Mood.HAPPY){
             imageURI = s_happySvgImageUri;
         }else{
             imageURI = s_sadSvgImageUri;

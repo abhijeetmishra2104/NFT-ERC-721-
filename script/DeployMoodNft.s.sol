@@ -10,14 +10,20 @@ contract DeployMoodNft is Script {
         string memory sadSvg = vm.readFile("img/sad.svg");
         string memory happySvg = vm.readFile("img/happy.svg");
 
-        vm.startBroadcast();
-        MoodNft moodNft = new MoodNft(
-            svgToImageUri(sadSvg), 
-            svgToImageUri(happySvg)
-        );
-        vm.stopBroadcast();
-        return moodNft;
+        bool shouldBroadcast = block.chainid == 31337;
+        if (shouldBroadcast) {
+            vm.startBroadcast();
+        }
 
+        MoodNft moodNft = new MoodNft(
+            SvgToImageUri(happySvg),
+            SvgToImageUri(sadSvg)
+        );
+
+        if (shouldBroadcast) {
+            vm.stopBroadcast();
+        }
+        return moodNft;
     }
 
     function SvgToImageUri(string memory svg)public pure returns(string memory) {

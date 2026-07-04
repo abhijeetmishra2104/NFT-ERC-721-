@@ -2,8 +2,8 @@
 
 pragma solidity ^0.8.18;
 
-import {MoodNft} from "../src/MoodNft.sol";
-import {Test, console} from "../lib/forge-std/src/Test.sol";
+import {MoodNft} from "../../src/MoodNft.sol";
+import {Test, console} from "../../lib/forge-std/src/Test.sol";
 
 
 contract MoodNftTest is Test {
