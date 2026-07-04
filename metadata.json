@@ -1,0 +1,39 @@
+{
+  "name": "Cosmic Shiba Club #0421",
+  "description": "A digital collectible from the Cosmic Shiba Club, featuring an adorable Shiba Inu. This ultra-cute pup sports a backward purple baseball cap, a gold hoop earring, and a teal bandana with a unique white paw print. The portrait is framed within a glowing cyber border against a cosmic gradient of pink, purple, and blue, complete with binary code accents.",
+  "image": "ipfs://QmY3fmVtgRkN4bKwPZAPZo5K4Gnkj1yT8wJ3QaMWk6NzgN",
+  "attributes": [
+    {
+      "trait_type": "Collection",
+      "value": "Cosmic Shiba Club"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "0421"
+    },
+    {
+      "trait_type": "Breed",
+      "value": "Shiba Inu"
+    },
+    {
+      "trait_type": "Hat",
+      "value": "Purple Baseball Cap (Backward)"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "Teal Bandana with Paw Print"
+    },
+    {
+      "trait_type": "Earring",
+      "value": "Gold Hoop"
+    },
+    {
+      "trait_type": "Border Style",
+      "value": "Neon Cyber"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Cosmic Gradient with Binary Accents"
+    }
+  ]
+}
